@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is Tesla?",
+    "answer": "Tesla is an electric vehicle and clean energy company founded by Elon Musk and others."
+  },
+  {
+    "question": "Who is the CEO of Tesla?",
+    "answer": "Elon Musk is the CEO of Tesla."
+  },
+  {
+    "question": "What is the Tesla Model S?",
+    "answer": "The Tesla Model S is a premium all-electric luxury sedan."
+  },
+  {
+    "question": "What is the Tesla Model 3?",
+    "answer": "The Tesla Model 3 is a mid-size all-electric sedan designed for mass-market adoption."
+  },
+  {
+    "question": "What is the Tesla Model X?",
+    "answer": "The Tesla Model X is an all-electric SUV known for its falcon-wing doors."
+  },
+  {
+    "question": "What is the Tesla Model Y?",
+    "answer": "The Tesla Model Y is a compact all-electric SUV based on the Model 3 platform."
+  },
+  {
+    "question": "What is the Tesla Cybertruck?",
+    "answer": "The Tesla Cybertruck is an all-electric pickup truck with a stainless steel exoskeleton."
+  },
+  {
+    "question": "What is Autopilot?",
+    "answer": "Autopilot is Tesla's advanced driver assistance system that supports steering, acceleration, and braking."
+  },
+  {
+    "question": "What is Full Self-Driving (FSD)?",
+    "answer": "Full Self-Driving is Tesla's premium software package offering advanced autonomous driving features."
+  },
+  {
+    "question": "What is the range of Tesla Model 3 Long Range?",
+    "answer": "The Tesla Model 3 Long Range offers an estimated range of over 500 kilometers on a full charge."
+  },
+  {
+    "question": "What battery technology does Tesla use?",
+    "answer": "Tesla primarily uses lithium-ion battery technology, including 4680 battery cells in some models."
+  },
+  {
+    "question": "What is a Supercharger?",
+    "answer": "A Supercharger is Tesla's fast-charging network for quickly charging Tesla vehicles."
+  },
+  {
+    "question": "What is regenerative braking?",
+    "answer": "Regenerative braking converts kinetic energy into electrical energy to recharge the battery while slowing the car."
+  },
+  {
+    "question": "What is the top speed of Tesla Model S Plaid?",
+    "answer": "The Tesla Model S Plaid has a top speed of approximately 322 kilometers per hour."
+  },
+  {
+    "question": "How fast is Tesla Model S Plaid from 0 to 100 km/h?",
+    "answer": "The Tesla Model S Plaid accelerates from 0 to 100 km/h in about 2.1 seconds."
+  },
+  {
+    "question": "What is Tesla's Gigafactory?",
+    "answer": "A Gigafactory is a large-scale Tesla manufacturing facility for batteries, vehicles, and energy products."
+  },
+  {
+    "question": "Where is Tesla headquartered?",
+    "answer": "Tesla is headquartered in Austin, Texas, United States."
+  },
+  {
+    "question": "What is the Tesla Roadster?",
+    "answer": "The Tesla Roadster is a high-performance all-electric sports car."
+  },
+  {
+    "question": "What is over-the-air software update?",
+    "answer": "Tesla vehicles receive wireless software updates that add new features and improvements."
+  },
+  {
+    "question": "What is Tesla Energy?",
+    "answer": "Tesla Energy is Tesla's division focused on solar panels, solar roofs, and battery storage products."
+  }
+]
